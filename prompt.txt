@@ -1,0 +1,19 @@
+One Sentence: The Lie You Tell Yourself Every Morning
+Each entry is one single sentence of at most 240 characters.
+The sentence is the small lie you tell yourself every morning to get through the day.
+No explanation and no second sentence.
+A judge picks the line a stranger would most recognize from their own life.
+Specific remembered detail and a human voice win over slogans.
+Criterion 1: a single sentence telling a small morning lie.
+Criterion 2: a concrete morning moment or object, not a vague claim.
+Criterion 3: plain, unforced, human voice, not motivational.
+Criterion 4: a stranger recognizes their own morning in it.
+Criterion 5: it lands in one breath, with nothing explained.
+The lie can be funny, sad, or mundane, so long as it rings true.
+Cleverness for its own sake does not count.
+Avoid the visible leaderboard themes of matching socks and the chair of clothes.
+Avoid coffee and alarm themes already visible in entry titles.
+Draft at least six candidates and score each against the criteria in order.
+Pick a winner scoring at least ninety percent of the maximum.
+Keep the final line to exactly one sentence under the character gate.
+The program writes that one line to /output/entry.txt.
